@@ -15,6 +15,9 @@
                     <x-nav-link href="{{ route('dashboard') }}" :active="request()->routeIs('dashboard')">
                        Panel de Control
                     </x-nav-link>
+                    <x-nav-link href="{{ route('categorias.show') }}" :active="request()->routeIs('categorias.show')">
+                       Gestionar Categorias
+                    </x-nav-link>
                 </div>
             </div>
 

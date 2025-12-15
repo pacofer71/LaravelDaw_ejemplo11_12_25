@@ -1,5 +1,6 @@
 <?php
 
+use App\Livewire\MostrarCategorias;
 use App\Models\Post;
 use Illuminate\Support\Facades\Route;
 
@@ -17,6 +18,8 @@ Route::middleware([
     Route::get('/dashboard', function () {
         return view('dashboard');
     })->name('dashboard');
+
+    Route::get('categorias', MostrarCategorias::class)->name('categorias.show');
 
     
 });

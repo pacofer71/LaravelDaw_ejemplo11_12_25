@@ -48,4 +48,14 @@ class MostrarCategorias extends Component
         $this->uform->setCategory($category);
         $this->mostrarUpdate=true;
     }
+    public function update(){
+        $this->uform->updateForm();
+        $this->dispatch('mensaje', 'Categoria Actualizada');
+        $this->cancelar();
+
+    }
+    public function cancelar(){
+        $this->mostrarUpdate=false;
+        $this->uform->resetForm();
+    }
 }

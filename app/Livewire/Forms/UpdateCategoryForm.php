@@ -8,7 +8,8 @@ use App\Models\Category;
 
 class UpdateCategoryForm extends Form
 {
-    public Category $category;
+    public ?Category $category=null;
+
     public string $nombre="";
     
     #[Validate(['required', 'color'])]

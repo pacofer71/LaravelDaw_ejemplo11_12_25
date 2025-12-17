@@ -12,12 +12,17 @@
 
                 <!-- Navigation Links -->
                 <div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex">
-                    <x-nav-link href="{{ route('dashboard') }}" :active="request()->routeIs('dashboard')">
-                       Panel de Control
-                    </x-nav-link>
-                    <x-nav-link href="{{ route('categorias.show') }}" :active="request()->routeIs('categorias.show')">
-                       Gestionar Categorias
-                    </x-nav-link>
+                    @auth
+                        <x-nav-link href="{{ route('dashboard') }}" :active="request()->routeIs('dashboard')">
+                            Panel de Control
+                        </x-nav-link>
+                        <x-nav-link href="{{ route('categorias.show') }}" :active="request()->routeIs('categorias.show')">
+                            Gestionar Categorias
+                        </x-nav-link>
+                        <x-nav-link href="{{ route('posts.show') }}" :active="request()->routeIs('posts.show')">
+                            Gestionar Posts
+                        </x-nav-link>
+                    @endauth
                 </div>
             </div>
 

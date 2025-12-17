@@ -91,7 +91,7 @@
         </x-slot>
         <x-slot name="footer">
             <div class="flex flex-row-reverse gap-2">
-                <button class="p-2 text-white rounded-lg bg-blue-500 hover:bg-blue-700 font-bold" wire:click="guardar">
+                <button class="p-2 text-white rounded-lg bg-blue-500 hover:bg-blue-700 font-bold" wire:click="update">
                     <i class="fas fa-save mr-2"></i>EDITAR
                 </button>
                 <button class="p-2 text-white rounded-lg bg-red-500 hover:bg-red-700 font-bold" wire:click="cancelar">
